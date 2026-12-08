@@ -112,6 +112,7 @@ TVBox 是一款开源的 Android 电视盒子影视软件，最早由 `CatVodTVO
 | [cwe88108/free-new-desk-public](https://github.com/cwe88108/free-new-desk-public) | Windows 11 x64 的 TVBox / FongMi 风格桌面播放器 | 125 | 2026-10 |
 | [zhujinrun/FongMi-Player](https://github.com/zhujinrun/FongMi-Player) | 基于影视 APP 扩展的跨平台桌面播放器，解析主流 TVBox 源 | 33 | 2026-11 |
 | [LanLanff/FlyTV](https://github.com/LanLanff/FlyTV) | TVBox 电脑版（Windows），免安装绿色包，网盘播放 / 弹幕 / 历史同步 | 32 | 2026-11 |
+| [upchr/meow](https://github.com/upchr/meow) | 猫窝 Meow：GPL-3.0 开源跨端影视客户端宿主（Android TV / 手机 / PC / NAS 同源同进度），支持弹幕、直播、片库；可导入 TVBox / FongMi / CatVod 源包与 JS/PY 扩展源，需自行导入配置 · [文档](https://upchr.github.io/meow/) · [下载](https://github.com/upchr/meow/releases/latest) | 30 | 2026-12 |
 | [jianbinzhang1987/OKPlayer](https://github.com/jianbinzhang1987/OKPlayer) | 兼容 FongMi / TVBox 配置格式的跨平台桌面播放器 | 18 | 2026-11 |
 | [tengdechun/tvbox-desktop](https://github.com/tengdechun/tvbox-desktop) | TVBox / CatVod 兼容的 Windows 桌面客户端 | 16 | 2026-08 |
 | [shareu007/tvbox-Swift-macOS](https://github.com/shareu007/tvbox-Swift-macOS) | 原生 SwiftUI 的 TVBox 客户端（macOS / iOS） | 9 | 2026-10 |
