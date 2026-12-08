@@ -112,6 +112,7 @@ A large ecosystem has grown around it:
 | [cwe88108/free-new-desk-public](https://github.com/cwe88108/free-new-desk-public) | TVBox/FongMi-style desktop player for Windows 11 x64 | 125 | 2026-10 |
 | [zhujinrun/FongMi-Player](https://github.com/zhujinrun/FongMi-Player) | Cross-platform desktop player parsing mainstream TVBox sources | 33 | 2026-11 |
 | [LanLanff/FlyTV](https://github.com/LanLanff/FlyTV) | TVBox for Windows, portable; cloud-drive playback, danmaku, history sync | 32 | 2026-11 |
+| [upchr/meow](https://github.com/upchr/meow) | Meow: GPL-3.0 open-source cross-platform media client host (Android TV / phone / PC / NAS, same sources and progress), with danmaku, live TV and local library; imports TVBox / FongMi / CatVod sources and JS/PY extensions, sources not bundled · [Docs](https://upchr.github.io/meow/) · [Downloads](https://github.com/upchr/meow/releases/latest) | 30 | 2026-12 |
 | [jianbinzhang1987/OKPlayer](https://github.com/jianbinzhang1987/OKPlayer) | Cross-platform desktop player compatible with FongMi / TVBox configs | 18 | 2026-11 |
 | [tengdechun/tvbox-desktop](https://github.com/tengdechun/tvbox-desktop) | TVBox / CatVod-compatible Windows desktop client | 16 | 2026-08 |
 | [shareu007/tvbox-Swift-macOS](https://github.com/shareu007/tvbox-Swift-macOS) | Native SwiftUI TVBox client for macOS / iOS | 9 | 2026-10 |
